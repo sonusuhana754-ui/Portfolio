@@ -444,7 +444,7 @@ const PROJECT_DATA = {
     tech: ["JavaScript", "TensorFlow.js", "Vercel", "Chart.js", "WebSockets", "Node.js"],
     links: `
       <a href="https://crowdsense-ai-flame.vercel.app" target="_blank" rel="noopener" class="btn-primary">Launch Live Site &nbsp;↗</a>
-      <a href="https://github.com/sonusuhana754-ui" target="_blank" rel="noopener" class="btn-secondary">GitHub Code</a>
+      <a href="https://github.com/sonusuhana754-ui/crowdsense-ai" target="_blank" rel="noopener" class="btn-secondary">GitHub Code</a>
     `
   },
   studyai: {
@@ -460,39 +460,24 @@ const PROJECT_DATA = {
     tech: ["React Native", "Gemini AI API", "Groq AI", "Firebase Firestore", "FSRS Algorithm"],
     links: `
       <a href="https://studyai-self.vercel.app" target="_blank" rel="noopener" class="btn-primary">Launch Live App &nbsp;↗</a>
-      <a href="https://github.com/sonusuhana754-ui" target="_blank" rel="noopener" class="btn-secondary">GitHub Code</a>
+      <a href="https://github.com/sonusuhana754-ui/studyai" target="_blank" rel="noopener" class="btn-secondary">GitHub Code</a>
     `
   },
-  armoriq: {
-    tag: "National Hackathon · AI Safety Shield",
-    title: "ArmorIQ Gateway",
-    desc: "ArmorIQ is an enterprise AI governance middleware designed to enforce zero-trust security rules between core customer databases and Large Language Models. Built at the TRAE National Hackathon 2025, ArmorIQ intercepts LLM queries and output tokens to filter out prompt injections, PII leaks, script executions, and toxic parameters across 8 layers.",
+  
+  "logistic-system": {
+    tag: "AMC Hackathon · AI Logistics",
+    title: "Smart-Logistic-Optimizer",
+    desc: "AI-Powered Intelligent Logistics Optimization System — An end-to-end platform for real-time route optimization, delivery prediction, and fleet management using machine learning. Built for the AMC College Hackathon to address last-mile delivery inefficiencies with predictive modeling and intelligent routing algorithms.",
     features: [
-      "8-layered sandboxed governance framework checking inputs, schemas, and API returns.",
-      "Sub-12ms processing footprint utilizing optimized client regex and validation models.",
-      "Interactive audit logger tracking query origins, validation states, and alert metrics.",
-      "Dynamic policy engine for custom organization controls and blocklists."
+      "Real-time route optimization using machine learning algorithms to minimize delivery time and fuel costs.",
+      "Delivery time prediction model trained on historical traffic and weather data for accurate ETAs.",
+      "Fleet management dashboard with real-time tracking and performance analytics.",
+      "RESTful API built with FastAPI for seamless integration with existing logistics systems."
     ],
-    tech: ["TypeScript", "Zero Trust", "AI Security", "Node.js", "RegEx Engines", "Vercel"],
+    tech: ["Python", "Scikit-learn", "FastAPI", "Machine Learning", "Vercel"],
     links: `
-      <a href="https://armor-teal.vercel.app" target="_blank" rel="noopener" class="btn-primary">Open Sandbox Demo &nbsp;↗</a>
-      <a href="https://github.com/sonusuhana754-ui" target="_blank" rel="noopener" class="btn-secondary">GitHub Code</a>
-    `
-  },
-  supplierlens: {
-    tag: "SheBuilds Hackathon · Vendor Auditing",
-    title: "SupplierLens AI",
-    desc: "SupplierLens AI is an automated risk-intelligence scanner for procurement teams. It queries official registries via GSTIN lookup to verify tax filings, financial histories, and legal active states. The gathered data is fed into a Claude-powered summarizer to generate detailed compliance reports, which can be instantly downloaded as automated PDFs. Built during the SheBuilds Hackathon.",
-    features: [
-      "GSTIN API integration for instant verification of business credentials and active filings.",
-      "Claude AI Summaries that synthesize compliance risks and flag red-flag transactions.",
-      "Automated PDF compliance exports using custom layout generation templates.",
-      "Lovable system design ensuring 100% responsive and visually impressive layout for business clients."
-    ],
-    tech: ["Claude API", "Lovable Platform", "GSTIN API", "PDF Generation Libraries", "React Core"],
-    links: `
-      <span class="btn-primary" style="opacity: 0.5; cursor: not-allowed;">In Private Sandbox Development</span>
-      <a href="https://github.com/sonusuhana754-ui" target="_blank" rel="noopener" class="btn-secondary">GitHub Profile</a>
+      <a href="https://smart-logistics-optimizer-git-main-sonusuhana754-uis-projects.vercel.app/" target="_blank" rel="noopener" class="btn-primary">Launch Live Site &nbsp;↗</a>
+      <a href="https://github.com/sonusuhana754-ui/smart-logistics-optimizer" target="_blank" rel="noopener" class="btn-secondary">GitHub Code</a>
     `
   }
 };
