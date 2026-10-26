@@ -431,15 +431,44 @@ function initTiltCards() {
 
 /* ── Project Showcase Modals ── */
 const PROJECT_DATA = {
+  nirmaan: {
+    tag: "AI · EdTech · Career Development",
+    title: "Nirmaan",
+    desc: "Nirmaan is an AI-powered Build-to-Hire ecosystem for students. It assesses a learner's skills, suggests role-aligned projects and roadmaps, and connects completed work to career opportunities.",
+    features: [
+      "Skill assessment using GitHub, LinkedIn profiles, or a guided self-assessment.",
+      "Adaptive project roadmaps designed around target roles and skill gaps.",
+      "A project-building studio with an AI copilot.",
+      "Internship and job matching informed by a student's skills and project progress."
+    ],
+    tech: ["Next.js", "AI", "Monaco Editor"],
+    links: `
+      <a href="https://github.com/sonusuhana754-ui/Nirmaan" target="_blank" rel="noopener" class="btn-secondary">GitHub Repository</a>
+    `
+  },
+  marga: {
+    tag: "AI · Optimization · Transportation",
+    title: "Marga",
+    desc: "Marga explores quantum-inspired fleet routing for capacitated vehicle routing and time-window problems. Its volatility-adaptive quantum-behaved particle swarm optimizer is benchmarked against an OR-Tools baseline.",
+    features: [
+      "Volatility-adaptive QPSO with a fixed-beta ablation baseline.",
+      "OR-Tools baseline for comparing route costs.",
+      "FastAPI backend and React + Vite + MapLibre frontend.",
+      "Benchmark scenarios and measured results documented in the repository."
+    ],
+    tech: ["Python", "FastAPI", "React", "Vite", "MapLibre", "OR-Tools"],
+    links: `
+      <a href="https://github.com/sonusuhana754-ui/Marga" target="_blank" rel="noopener" class="btn-secondary">GitHub Repository</a>
+    `
+  },
   crowdsense: {
     tag: "Production · Computer Vision",
     title: "CrowdSense AI",
-    desc: "CrowdSense AI is an artificial intelligence-driven safety and density monitoring platform designed for event managers and public transit networks. By processing digital camera feeds locally or on servers, it estimates real-time density matrix metrics, identifies potential bottlenecks, and notifies coordinators before critical crowd levels are breached. Deployed on Vercel with web analytics modules, it offers low-power performance and visual graphs.",
+    desc: "CrowdSense AI is a real-time crowd safety intelligence system that combines vision and audio signals to detect risk, reason about emergencies, and support incident response.",
     features: [
-      "Custom browser-optimized object detection model built on TensorFlow.js.",
-      "Real-time visual alerts and webhook integrations triggered during safety hazards.",
-      "Comprehensive heatmaps, peak times, and flow analysis chart graphs.",
-      "Architected with local analysis modes to maintain citizen privacy regulations."
+      "Multimodal risk detection using vision and audio.",
+      "Emergency reasoning to help interpret potential incidents.",
+      "Incident response support for crowd safety workflows."
     ],
     tech: ["JavaScript", "TensorFlow.js", "Vercel", "Chart.js", "WebSockets", "Node.js"],
     links: `
@@ -459,7 +488,7 @@ const PROJECT_DATA = {
     ],
     tech: ["React Native", "Gemini AI API", "Groq AI", "Firebase Firestore", "FSRS Algorithm"],
     links: `
-      <a href="https://studyai-self.vercel.app" target="_blank" rel="noopener" class="btn-primary">Launch Live App &nbsp;↗</a>
+      <a href="https://astra-chi-lime.vercel.app" target="_blank" rel="noopener" class="btn-primary">Launch Live App &nbsp;↗</a>
       <a href="https://github.com/sonusuhana754-ui/studyai" target="_blank" rel="noopener" class="btn-secondary">GitHub Code</a>
     `
   },
