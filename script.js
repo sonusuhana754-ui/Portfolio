@@ -394,7 +394,8 @@ function initTiltCards() {
     'AI & ML Student Developer',
     'Full Stack System Builder',
     'IEEE Computer Society Chair',
-    'Google Student Ambassador'
+    'Google Student Ambassador',
+    'AI Developer Advocate'
   ];
   
   const el = document.getElementById('typed-text');
@@ -462,31 +463,31 @@ const PROJECT_DATA = {
     `
   },
   crowdsense: {
-    tag: "Production · Computer Vision",
+    tag: "AMD AgenticStack Hackathon · AI Safety",
     title: "CrowdSense AI",
-    desc: "CrowdSense AI is a real-time crowd safety intelligence system that combines vision and audio signals to detect risk, reason about emergencies, and support incident response.",
+    desc: "A multimodal crowd-safety system that analyses live camera feeds and speech to flag risk conditions in under 10 seconds, then generates a 5-level incident protocol with unit-specific response commands.",
     features: [
-      "Multimodal risk detection using vision and audio.",
-      "Emergency reasoning to help interpret potential incidents.",
-      "Incident response support for crowd safety workflows."
+      "Multimodal risk detection from live camera (OpenCV) and speech (Whisper).",
+      "Two-stage reasoning pipeline (propose, critique, refine) producing a 5-level incident protocol.",
+      "Next.js 15 frontend + FastAPI backend deployed on Vercel.",
+      "Architected for GPU inference (AMD MI300X-ready)."
     ],
-    tech: ["JavaScript", "TensorFlow.js", "Vercel", "Chart.js", "WebSockets", "Node.js"],
+    tech: ["Next.js 15", "TypeScript", "FastAPI", "Llama 4 (Groq)", "Whisper", "OpenCV", "Tailwind CSS"],
     links: `
       <a href="https://crowdsense-ai-flame.vercel.app" target="_blank" rel="noopener" class="btn-primary">Launch Live Site &nbsp;↗</a>
       <a href="https://github.com/sonusuhana754-ui/crowdsense-ai" target="_blank" rel="noopener" class="btn-secondary">GitHub Code</a>
     `
   },
   studyai: {
-    tag: "Production · Adaptive EdTech",
+    tag: "Personal Project · EdTech",
     title: "StudyAI",
-    desc: "StudyAI is a smart mobile learning companion designed to optimize student retention. Leveraging the SuperMemo-2 (SM2) spaced repetition algorithm, the app schedules flashcards and review quizzes at scientifically ideal intervals. An explanation module powered by Gemini and Groq APIs breaks down complex STEM topics into step-by-step animated explainers.",
+    desc: "AI study companion with Gemini and Groq powered tutoring, flashcard generation and study planning, a custom FSRS spaced-repetition engine, and an animated video explainer pipeline.",
     features: [
-      "Gemini & Groq APIs integration for generating adaptive learning materials based on quiz mistakes.",
-      "Spaced Repetition Scheduler (FSRS/SM2) for maximizing long-term memory retention.",
-      "Off-line sync: saves student progress locally and syncs with Firebase Firestore when connected.",
-      "Interactive gamified gamification loop (achievements, streaks, and peer leaderboards)."
+      "Gemini and Groq powered tutoring, flashcard generation, and study planning.",
+      "Custom FSRS spaced-repetition engine.",
+      "Animated video explainer pipeline."
     ],
-    tech: ["React Native", "Gemini AI API", "Groq AI", "Firebase Firestore", "FSRS Algorithm"],
+    tech: ["TypeScript", "Next.js", "React", "Firebase", "Gemini API", "Groq API"],
     links: `
       <a href="https://astra-chi-lime.vercel.app" target="_blank" rel="noopener" class="btn-primary">Launch Live App &nbsp;↗</a>
       <a href="https://github.com/sonusuhana754-ui/studyai" target="_blank" rel="noopener" class="btn-secondary">GitHub Code</a>
@@ -494,19 +495,32 @@ const PROJECT_DATA = {
   },
   
   "logistic-system": {
-    tag: "AMC Hackathon · AI Logistics",
-    title: "Smart-Logistic-Optimizer",
-    desc: "AI-Powered Intelligent Logistics Optimization System — An end-to-end platform for real-time route optimization, delivery prediction, and fleet management using machine learning. Built for the AMC College Hackathon to address last-mile delivery inefficiencies with predictive modeling and intelligent routing algorithms.",
+    tag: "Personal Project · AI Logistics",
+    title: "Smart Logistics & Supply Chain Optimizer",
+    desc: "End-to-end logistics platform combining demand forecasting, shipment planning and graph-based route optimization, with an interactive React dashboard for analytics and route visualization.",
     features: [
-      "Real-time route optimization using machine learning algorithms to minimize delivery time and fuel costs.",
-      "Delivery time prediction model trained on historical traffic and weather data for accurate ETAs.",
-      "Fleet management dashboard with real-time tracking and performance analytics.",
-      "RESTful API built with FastAPI for seamless integration with existing logistics systems."
+      "Demand forecasting and shipment planning in an end-to-end logistics platform.",
+      "Graph-based route optimization.",
+      "Interactive React dashboard for analytics and route visualization."
     ],
-    tech: ["Python", "Scikit-learn", "FastAPI", "Machine Learning", "Vercel"],
+    tech: ["Python", "React", "Vite", "FastAPI", "Scikit-learn", "Pandas", "NumPy"],
     links: `
       <a href="https://smart-logistics-optimizer-git-main-sonusuhana754-uis-projects.vercel.app/" target="_blank" rel="noopener" class="btn-primary">Launch Live Site &nbsp;↗</a>
       <a href="https://github.com/sonusuhana754-ui/smart-logistics-optimizer" target="_blank" rel="noopener" class="btn-secondary">GitHub Code</a>
+    `
+  },
+  armoriq: {
+    tag: "TRAE National Hackathon · AI Governance",
+    title: "ArmorIQ",
+    desc: "Zero-trust AI governance middleware with 8 security guard layers that governs the actions of autonomous AI agents.",
+    features: [
+      "Zero-trust governance middleware for autonomous AI agent actions.",
+      "Eight security guard layers.",
+      "Live deployment on Vercel."
+    ],
+    tech: ["AI Agents", "Security", "Vercel"],
+    links: `
+      <a href="https://armor-teal.vercel.app" target="_blank" rel="noopener" class="btn-primary">Launch Live Site &nbsp;↗</a>
     `
   }
 };
